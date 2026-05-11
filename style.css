@@ -1,0 +1,52 @@
+:root {
+  --accent: #00e5ff;
+  --accent2: #ff6b6b;
+  --accent3: #ffd166;
+  --bg-deep: #0a0f1e;
+  --bg-card: #111827;
+  --text-main: #e2e8f0;
+  --text-muted: #64748b;
+  --border: rgba(255,255,255,0.08);
+}
+.slidev-layout {
+  background: var(--bg-deep) !important;
+  color: var(--text-main);
+  padding: 1.5rem !important; /* reduce padding from 2-3em */
+}
+/* Reduce default font sizes to prevent bleed-through on text-heavy slides */
+.slidev-layout h1 {
+  font-size: 2rem !important;
+  margin-bottom: 0.5rem !important;
+}
+.slidev-layout h3 {
+  font-size: 1.2rem !important;
+  margin-top: 0.5rem !important;
+  margin-bottom: 0.2rem !important;
+}
+.slidev-layout p, .slidev-layout li {
+  font-size: 0.9rem !important;
+  line-height: 1.4 !important;
+  margin-bottom: 0.3rem !important;
+}
+.slidev-layout ul {
+  margin-bottom: 0.5rem !important;
+}
+.two-col { 
+  gap: 1rem !important; 
+  margin-top: 0.5rem !important; 
+}
+.callout { 
+  margin-top: 0.5rem !important; 
+  padding: 0.5rem 0.8rem !important; 
+}
+/* Ensure SVG text scales correctly and is not affected by slide font sizing */
+svg text {
+  font-size: 12px;
+}
+/* Fix contrast for inline code blocks (e.g. [H, W, C]) */
+.slidev-layout code {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent3);
+  padding: 0.15rem 0.3rem;
+  border-radius: 4px;
+}
